@@ -2,7 +2,11 @@
 
 ### DevOps Engineer | Cloud & Infrastructure Automation | CI/CD
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/DevOps-Engineer-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/DevOps-Engineer-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/DevOps-Engineer-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/DevOps-Engineer-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Cloud-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)" />
+\</p>
 
 ---
 
@@ -34,30 +38,30 @@ My goal is to build reliable, scalable and automated infrastructure using modern
 
 ### Cloud & Infrastructure
 
-\<p>
+\<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,linux](https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,linux)" alt="Cloud and Infrastructure Tools" />
 \</p>
 
 ### CI/CD & Version Control
 
-\<p>
+\<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=jenkins,git,github,gitlab](https://skillicons.dev/icons?i=jenkins,git,github,gitlab)" alt="CI/CD and Version Control Tools" />
 \</p>
 
 ### Programming & Scripting
 
-\<p>
+\<p align="left">
 &#x20; \<img src="[https://skillicons.dev/icons?i=java,python,bash,spring,maven](https://skillicons.dev/icons?i=java,python,bash,spring,maven)" alt="Programming and Scripting Tools" />
 \</p>
 
 ### Monitoring & DevOps Ecosystem
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge\&logo=prometheus\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge\&logo=grafana\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge\&logo=helm\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge\&logo=aqua\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge\&logo=sonarqube\&logoColor=white)" />
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge\&logo=prometheus\&logoColor=white)" alt="Prometheus" />
+&#x20; \<img src="[https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge\&logo=grafana\&logoColor=white)" alt="Grafana" />
+&#x20; \<img src="[https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge\&logo=helm\&logoColor=white)" alt="Helm" />
+&#x20; \<img src="[https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge\&logo=aqua\&logoColor=white)" alt="Trivy" />
+&#x20; \<img src="[https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge\&logo=sonarqube\&logoColor=white)" alt="SonarQube" />
 \</p>
 
 ---
@@ -79,7 +83,7 @@ My goal is to build reliable, scalable and automated infrastructure using modern
 
 ### 2. DevOps Platform & Automation Lab
 
-**Technologies:** Docker, Kubernetes, Terraform, GitHub Actions, Prometheus, Grafana
+**Technologies:** Docker, Kubernetes, Terraform, Prometheus, Grafana
 
 - Practicing infrastructure automation.
 - Deploying containerized applications.
@@ -111,17 +115,11 @@ My goal is to build reliable, scalable and automated infrastructure using modern
 
 ## 📊 GitHub Profile
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Pattu1008&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Pattu1008\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Pattu1008&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Pattu1008\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Pattu1008&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Pattu1008\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Pattu1008&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Pattu1008\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Pattu1008&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Pattu1008\&theme=tokyo-night\&hide_border=true)" width="100%" alt="GitHub Activity Graph" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Pattu1008&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Pattu1008\&theme=tokyo-night\&hide_border=true)" width="100%" alt="GitHub Activity Graph" /> \</p>
 
 ---
 
@@ -139,11 +137,7 @@ My goal is to build reliable, scalable and automated infrastructure using modern
 
 ## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Pattu1008](https://github.com/Pattu1008)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Pattu1008-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Pattu1008-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/Pattu1008](https://github.com/Pattu1008)">     \<img src="[https://img.shields.io/badge/GitHub-Pattu1008-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Pattu1008-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />   \</a> \</p>
 
 ---
 
